@@ -10,3 +10,11 @@
 ### Day-2
 - Made few changes to the Service layer and the Repository layer.
 - Added the @Entity, @Id, @Column, @OneToMany, @OneToOne, @Temporal(TemporalType.DATE) type of annotations.
+
+### Day-3
+- Updated the Repository layer by adding the JPA Repository to all the repositories.
+- Added the @Autowired annotations and the @Service annotations.
+- Finished the Impl (Implementation) for all the Service layers.
+- Added the @OneToOne and @OneToMany annotations for the relationship mapping.
+- Used the @Enumerated (@Enumerated(EnumType.STRING)) for the STATUS Enum class.
+- 
