@@ -17,8 +17,17 @@
 - Finished the Impl (Implementation) for all the Service layers.
 - Added the @OneToOne and @OneToMany annotations for the relationship mapping.
 - Used the @Enumerated (@Enumerated(EnumType.STRING)) for the STATUS Enum class.
+- Used the optional<> which is used for null pointer exception.
 
 ### Day-4
-- Error fixing for the service Impl layer
-- Added @Service annotations
-- Added @Transactional annotations 
+- Error fixing for the service Impl layer.
+- Added @Service annotations.
+- Added @Transactional annotations.
+- Used the @RestController annotations.
+- Created controller package with all the REST controller classes.
+- Used the @RequestMapping annotations.
+- Used the @GetMapping @PostMapping @DeleteMapping @Putmapping to RESTful Controller.
+- Used the @Autowired annotation which is used for abstract classes.
+
+### Day-5
+- Error fixing for the controller layer.
