@@ -17,3 +17,8 @@
 - Finished the Impl (Implementation) for all the Service layers.
 - Added the @OneToOne and @OneToMany annotations for the relationship mapping.
 - Used the @Enumerated (@Enumerated(EnumType.STRING)) for the STATUS Enum class.
+
+### Day-4
+- Error fixing for the service Impl layer
+- Added @Service annotations
+- Added @Transactional annotations 
