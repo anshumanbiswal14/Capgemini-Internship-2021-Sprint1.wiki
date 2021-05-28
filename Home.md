@@ -31,3 +31,11 @@
 
 ### Day-5
 - Error fixing for the controller layer.
+
+### Day-6
+- Error fixing for the Service Impl.
+- Error Fix for the date module.
+- Added SWAGGER Documentation.
+- Added Global Exception Handler.
+- Added EMI Due Date 
+- Fixed all the REST Controllers and Tested them with POSTMAN Tool.
