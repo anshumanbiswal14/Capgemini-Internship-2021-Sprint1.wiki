@@ -39,3 +39,16 @@
 - Added Global Exception Handler.
 - Added EMI Due Date 
 - Fixed all the REST Controllers and Tested them with POSTMAN Tool.
+
+### Day-7
+- Fixed all the REST Controllers and Tested them with POSTMAN Tool.
+- EMI Service Fix.
+- EMI Due Dates Fix.
+- Oracle DB Fix.
+- Introduction to Mockito Test Cases.
+
+### Day-8
+- Mockito Test Cases.
+
+
+
